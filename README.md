@@ -1,2 +1,7 @@
-# makefun-divisor-sum-128-p331
-128 big-number divisor sums in fast Python
+[![make.fun · u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063.svg)](https://make.fun/bounty/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)
+[![rank](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/linjiangyu52-coder/makefun-divisor-sum-128-p331/rank.svg)](https://make.fun/bounty/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)
+[![reward](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/linjiangyu52-coder/makefun-divisor-sum-128-p331/reward.svg)](https://make.fun/bounty/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)
+
+# Square-Root Shortcut, Seven-Base Certainty
+
+Exact divisor sums for up to 128 integers below 2^62: small-prime stripping, a perfect-square shortcut, deterministic seven-base Miller-Rabin for 64-bit range, and Pollard-Brent with batched gcd and restart constants. Results are cached per distinct input. `main.py` reads the single `/input/<id>.in` file and writes `/output/<id>.out`.
